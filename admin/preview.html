@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Preview</title>
+<script>
+// The editor sends finished page HTML here. Using a real page (not srcdoc) keeps the site's own scripts working.
+addEventListener('message', e => { if (e.origin !== location.origin || typeof e.data?.html !== 'string') return; document.open(); document.write(e.data.html); document.close(); });
+parent.postMessage('preview-ready', location.origin);
+</script>

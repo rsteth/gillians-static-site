@@ -1,5 +1,7 @@
 {
   "apiUrl": "",
   "googleClientId": "",
-  "adobeFontsKit": ""
+  "adobeFontsKit": "",
+  "repo": "rsteth/gillians-static-site",
+  "branch": "main"
 }

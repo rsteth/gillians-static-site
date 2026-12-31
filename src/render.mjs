@@ -149,5 +149,9 @@ ${page.type === 'gallery' ? galleryBody(ctx, page) : pageBody(ctx, page)}
 }
 
 // Folder URLs on the old site (/painting, /exhibitions…) forwarded to the first page inside.
-export const redirects = (ctx) => ctx.site.nav.filter(n => n.path && n.pages?.length).map(n => [n.path, pageUrl(ctx, ctx.pages.get(n.pages[0]))]);
+// site.redirects ({ "/old-address": "page-id" }) keeps links working after a page's address changes.
+export const redirects = ctx => [
+  ...ctx.site.nav.filter(n => n.path && n.pages?.length).map(n => [n.path, n.pages[0]]),
+  ...Object.entries(ctx.site.redirects || {}),
+].filter(([, id]) => ctx.pages.has(id)).map(([from, id]) => [from, pageUrl(ctx, ctx.pages.get(id))]);
 export const renderRedirect = (ctx, to) => `<!doctype html><html lang="en"><meta charset="utf-8"><title>${esc(ctx.site.title)}</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${esc(to)}"><script>location.replace(${JSON.stringify(to).replace(/</g, '\\u003c')}+location.hash)</script><a href="${esc(to)}">Continue</a></html>\n`;
