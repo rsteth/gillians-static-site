@@ -1,0 +1,20 @@
+{
+  "name": "gilliannhaigh.com",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node dev/server.mjs",
+    "test": "node --test",
+    "import": "node tools/import-squarespace.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

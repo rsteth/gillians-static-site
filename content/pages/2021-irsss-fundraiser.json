@@ -1,0 +1,643 @@
+{
+  "id": "2021-irsss-fundraiser",
+  "type": "page",
+  "path": "/2021-irsss-art-sale-fundraiser",
+  "title": "2021 IRSSS Fundraiser",
+  "navLabel": "2021 IRSSS Fundraiser",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\"> Residential School Survivor Society Fundraiser </h1>"
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h3 style=\"text-align:center\">Proceeds of sales will be donated to the Indian Residential School Survivor Society. </h3><p style=\"text-align:center\">IRSSS provides essential services to Residential School Survivors, their families, and those dealing with Intergenerational traumas. These impacts affect every family and every community across B.C. and Canada.</p><p style=\"text-align:center\">For more information please visit<a href=\"https://www.irsss.ca\" target=\"_blank\"> https://www.irsss.ca</a></p><h3 style=\"text-align:center\">Work is available to purchase June 30th - July 4th online. </h3><p style=\"text-align:center\">To purchase work please contact gilliannhaigh@gmail.com. Work will available for pickup at 1610 Pandora Street on Wednesday July 7th and July 9th from 5-8pm. </p><p style=\"text-align:center\"><br></p>"
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Zoe Cire</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/zoeanncardinalcire/\" target=\"_blank\"><strong>zoeanncardinalcire</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p></p><p>Zoe Cire is a visual artist born and raised on Treaty 6 territory of central Alberta, currently residing as a guest on unceded Musqueam, Squamish, and Tsleil-Waututh territories. Cire is an amalgam of Cree, Métis descent through her maternal side and mixed European paternally. Cire’s works talk with the culture that raised her, her kookum’s Cree lineage of Beaver Lake Cree Nation and mushoom’s Métis lineage. These conversations are expressed through forms of painting, beading and textile work. With a focus on the terrains of material association, Cire’spractice speaks with language and memory, where it can be found, and what it says when it reaches.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Twirling Unto</h2><p>SOLD $500.00</p><p>oil and beadwork on canvas<br>20\" x 24\"<br></p><h2>Orange Floral Earrings</h2><p>SOLD $85.00</p><p>11/0 czech seed beads, sterling silver findings, buffalo hide</p><p></p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/zoe-02.jpg",
+                  "w": 2500,
+                  "h": 2120
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/zoe-01.jpg",
+                  "w": 1500,
+                  "h": 2100
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/zoe-03.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/zoe-04.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/zoe-05.jpg",
+                  "w": 2500,
+                  "h": 1907
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/img-7935.jpg",
+                  "w": 2500,
+                  "h": 2500
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/img-7961.jpg",
+                  "w": 2500,
+                  "h": 2500
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Carlyn Yandle</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/carlynyandle/\" target=\"_blank\"><strong>carlynyandle</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p>Carlyn Yandle’s art practice interweaves a childhood steeped in West Coast counter-culture, a range of skills in traditional craft methods and her previous profession as an award-winning newspaper journalist. She finds inspiration by literally playing with ideas, often using culturally-embedded found materials and regularly sharing this creative process through writing. She splits her time between an off-grid studio of her own design on Lasqueti Island and her hometown of Vancouver, B.C.</p><p></p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Home Sweet Home</h2><p>$400.00</p><p>acrylic/embroidery on panel.<br>24\" x 24\"</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/carlyn-copy.jpg",
+                  "w": 2500,
+                  "h": 3161
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/carlyn-02-copy.jpg",
+                  "w": 2500,
+                  "h": 3084
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/carlyn-03.jpg",
+                  "w": 1935,
+                  "h": 1868
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Taryn Sheppard</h1><p style=\"text-align:center\"><strong>@</strong><a href=\"https://www.instagram.com/taransheppard/\" target=\"_blank\"><strong>taransheppard</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p>Taryn Sheppard (she/her) is an artist currently based in Vancouver on the unceded territories of the Musqueam, Squamish and Tsleil-Waututh Nations, originally from the Province of Newfoundland/ Ktaqmkuk and Labrador. Taryn's work explores the notion of meaning within architecture from psychological and technological perspectives, through a variety of mediums. Many of her works are investigations on architecture, space and infrastructure, the human experience of space and the changing effects of technology on the relationship between people and architecture. Drawing on her background as an architect specializing in digital fabrication, her process involves oil painting from 3d models and renderings as well as experimental robotic drawing and clay printing.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Day for Night I &amp; II</h2><p>$450.00 each, Number One SOLD</p><p>oil on panel<br>16\" x 20\"</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/taryn-04-copy.jpg",
+                  "w": 2500,
+                  "h": 1779
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/taryn-01-copy.jpg",
+                  "w": 1500,
+                  "h": 2100
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/taryn-03-copy.jpg",
+                  "w": 2500,
+                  "h": 3329,
+                  "focus": [
+                    0.989,
+                    0
+                  ]
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/taryn-02-copy.jpg",
+                  "w": 2500,
+                  "h": 3156
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Shawna Kiesman</h1><p style=\"text-align:center\"><strong>@</strong><a href=\"https://www.instagram.com/shawnakiesman/\" target=\"_blank\"><strong>shawnakiesman</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p></p><p>Shawna Kiesman was born in Prince Rupert, BC and was raised in Victoria, BC. Her mother is Tsimshian/Nisga’a and her father is Haida/German. Shawna graduated from Freda Diesing School of Northwest Coast Arts (First Nations Fine Art Diploma). Kiesman continued her education at Emily Carr University of Art + Design to gain her Bachelor of Fine Arts and further develop her artistic skills. </p><p>Since graduating, Shawna received a grant from First Peoples' Cultural Council, as well as attended the RBC Audain Museum Emerging Artist Program, Banff Centre for Arts and Creativity, and Bonnie McComb Kreye Studio residencies. Shawna is currently part of the Frame Sovereignty Collective as an invited Artist to create a personal project utilizing training and technologies. </p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Deep Roots</h2><p>$25</p><p>digital print<br>8\" x 10\"</p><h2>Matriarch</h2><p>$25</p><p>digital print<br>8\" x 10\"</p><h2>Front Bentwood Box</h2><p>$25</p><p>digital print<br>8\" x 10\"</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/il-fullxfull-3000035589-k3vh.jpg",
+                  "w": 1177,
+                  "h": 1575
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/il-fullxfull-3013740877-lwrj.jpg",
+                  "w": 1204,
+                  "h": 1611
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/il-fullxfull-3013757825-687w.jpg",
+                  "w": 1832,
+                  "h": 1379
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Maggee Day</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/maggeeday/\" target=\"_blank\"><strong>maggeeday</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "ratio": 3.772
+            },
+            {
+              "type": "text",
+              "html": "<p>Maggee Day is a visual artist working predominantly in the medium of oil paint. She studied at OCAD University in Toronto, ON where she received her BFA (2016), and completed her MFA at Emily Carr University in Vancouver, BC (2020). Day’s work challenges traditional conventions of representational painting by exploring new ways to utilize tools in our contemporary painting world. She combines traditional painting techniques, rendering approaches from the digital realm, and loose vandalizing brushstrokes to create complex paintings that oscillate between illusionism and autonomous abstraction. Day has exhibited across Canada and was awarded the 2018 Elizabeth Greenshields Foundation Grant in painting. Day lives and works in Vancouver, on the unceded land of the Coast Salish peoples.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<p></p><p></p><h2>Fragment <a href=\"https://www.instagram.com/explore/tags/2/\" target=\"_blank\">#2</a> </h2><p>$350 SOLD</p><p>oil on canvas,<br>14\" x 18\"</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/maggee-01-copy.jpg",
+                  "w": 1800,
+                  "h": 2431
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/maggee-02-copy.jpg",
+                  "w": 2500,
+                  "h": 3294
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">May Ann Villanueva</h1><p style=\"text-align:center\">@<strong>studiofundamentals</strong></p>"
+            },
+            {
+              "type": "spacer",
+              "ratio": 3.664
+            },
+            {
+              "type": "text",
+              "html": "<h2>Everyday Mug</h2><p>$35.00 each</p><p>hand thrown ceramic mug</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/mayann-01.jpg",
+                  "w": 2500,
+                  "h": 1841
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/mayann-02.jpg",
+                  "w": 2500,
+                  "h": 2977
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Olivia Di Liberto</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/chillivia/\" target=\"_blank\"><strong>chillivia</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "ratio": 3.772
+            },
+            {
+              "type": "text",
+              "html": "<h2>Sugar Dreams</h2>"
+            },
+            {
+              "type": "text",
+              "html": "<p>Olivia Di Liberto is a freelance artist and graphic designer located in Vancouver, BC. Her work focuses on illustration, installation, painting and mural art. She is influenced by the 1960/70s counterculture and uses vibrant illustrative elements, specific colour palettes and intricate line work to convey a feeling of cultural nostalgia. Vintage design and psychedelia is often referenced alongside her inspirations through her love for music, nature and travels.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<p>$350</p><p>Acrylic on panel<br>24” x 30”<br>2021</p><p></p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/olivia-01-copy.jpg",
+                  "w": 2500,
+                  "h": 3430
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/olivia-02-copy.jpg",
+                  "w": 2500,
+                  "h": 4104
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Mark George</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/mark_george_studios/\" target=\"_blank\"><strong>mark_george_studios</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<h2>Shade</h2><p>$100</p><p>beeswax, concrete<br>2.5\" × 10\"</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/mark-01.jpg",
+                  "w": 2500,
+                  "h": 3573
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/mark-02-copy.jpg",
+                  "w": 1883,
+                  "h": 2266
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Monique Motut-Firth</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/moniquemmf/\" target=\"_blank\"><strong>moniquemmf</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p>Monique Motut-Firth is a multidisciplinary visual artist, writer and educator working primarily in paper, paint and textiles.  Her current works investigate the use of collage and photomontage as critical strategies for exploring the role of technical images in knowledge production and cultural representation. The resulting <em>scrap-systems</em> link, layer and weave together disparate image cultures, eras and visual signifiers.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Free Cola Oil</h2><p>$200</p><p>Limited edition of 5<br>Handcut, mounted &amp; framed<br>9” x 9”</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/monique-01-copy.jpg",
+                  "w": 2500,
+                  "h": 2903
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/monique-02.jpg",
+                  "w": 2500,
+                  "h": 3265
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Jonathan H Alfaro</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/jonathan.h.alfaro/\" target=\"_blank\"><u><strong>jonathan.h.alfaro</strong></u></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "columns",
+              "cols": [
+                {
+                  "span": 6,
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "html": "<h2>Ugly Old Man Suit</h2><p>$450</p><p>pastel on paper<br>”25.5” x 19.5”<br>2021</p><p></p>"
+                    }
+                  ]
+                },
+                {
+                  "span": 6,
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "html": "<p></p><p>Jonathan Alfaro attempts to trace the history of the present and uncover the influences of mark-making. Working through a variety of mediums: drawing, painting, textile, and conversations. The dialogue between material and theory interrogates the intra-actions of his practice.</p>"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/jonathan-01.jpg",
+                  "w": 2500,
+                  "h": 2500
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/screen-shot-2021-06-27-at-10-08-46-pm.jpg",
+                  "w": 1346,
+                  "h": 1362
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Laura Clark</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/laura_marie_clark/\" target=\"_blank\"><strong>laura_marie_clark</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p></p><p></p><p></p><p>Laura Clark is a Visual Artist based in Vancouver, Canada. Clark’s photography, mixed media art, sculptures, and wearable art explores the vulnerability and fragility of the human landscape. Her artistic practice focuses on remnants left behind to reveal the change and transformation that takes place to shape thought, recollections and surroundings. Clark has extensively exhibited in galleries, public spaces and appears in private collections across British Columbia. She is an active and supportive member of the arts and culture community.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Resting With Emotion</h2><p>$300</p><p>2019<br>Archival Pigment Print\t<br>14 x 11 inches\t<br>Ed.of 1/8</p><h2>Laura Clark Art Tee</h2><p>$50</p><p>Locally Designed + Made, 100% cotton<br>Size Medium\t<br></p><h2>Laura Clark Art Tote</h2><p>$30 SOLD</p><p>Locally Designed + Made, 100% cotton</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/laura-01-copy.jpg",
+                  "w": 2500,
+                  "h": 3245
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/laura-02.jpg",
+                  "w": 2500,
+                  "h": 3339
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/laura-03.jpg",
+                  "w": 1658,
+                  "h": 2413
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/laura-04.jpg",
+                  "w": 1793,
+                  "h": 2347
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Jack Kenna</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/ken_ay/\" target=\"_blank\"><strong>ken_ay</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<h2>Tomatoes and Lemons</h2>"
+            },
+            {
+              "type": "text",
+              "html": "<p>Jack Kenna is an artist working on the unceded territories of the Musqueam, Squamish, and Tsleil-Waututh nations. Recent Exhibitions include ‘Inside Cat’ at Telephone Gallery in Vancouver and ‘A Clog in the Machine’ at the Alternator Centre for Contemporary Art in Kelowna. He graduated from ECUAD in 2019.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<p>$150  SOLD</p><p>pencil crayon on paper<br>9” x 12”<br>2021</p><h2>Sunflowers</h2><p>$150 </p><p>pencil crayon on paper<br>9” x 12”<br>2021</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/jack-01.jpg",
+                  "w": 750,
+                  "h": 998
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/jack-02.jpg",
+                  "w": 750,
+                  "h": 996
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\"><br>Nicole Ponsart</h1><p style=\"text-align:center\">@<strong>nicoleponsartceramics</strong></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p>“As an emerging artist, I’ve begun to shape my artistic identity around the natural wonders of our planet by combining geology with ceramics. Through this combination, I am able to explore through a modern approach, the timeless beauty and endless stories that are derived from the unceeded land we inhabit.”</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Picked Up Along the Way</h2><p>$200.00 SOLD</p><p>Cone 04 Terracotta and Cone 6 Ceramic, Various Glazes, Paracord, Copper Wire<br>Approximately 24\" x 5\"  </p><p></p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/niki.jpg",
+                  "w": 1800,
+                  "h": 2430
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/niki-02.jpg",
+                  "w": 1800,
+                  "h": 2700
+                }
+              ]
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Gillian Haigh</h1><p style=\"text-align:center\">@<a href=\"https://www.instagram.com/gillian.n.haigh/\" target=\"_blank\"><strong>gillian.n.haigh</strong></a></p>"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "text",
+              "html": "<p>Gillian Haigh is a visual artist based in Vancouver, BC working on the unceded traditional land of xʷməθkwəy̓əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and Səl̓ílwətaɬ (Tsleil-Waututh) Nations. </p><p>Gillian holds a BFA from Emily Carr University and her work has been featured in exhibitions across Canada including Trapp Projects, Arts Umbrella Splash Action, and The Morris &amp; Helen Belkin Gallery. </p><p>Grounded in painting, Gillian’s practice engages with a larger framework of queer theory and feminist thought which pursues the limits of our understanding and perception.</p>",
+              "float": "right",
+              "span": 6
+            },
+            {
+              "type": "text",
+              "html": "<h2>Study for Noon and Moon and Moon </h2><p>$350.00 </p><p>oil on canvas<br>20\" x 16\"  </p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fit",
+              "lightbox": true,
+              "items": [
+                {
+                  "src": "media/2021-irsss-fundraiser/dscf2379-copy.jpg",
+                  "w": 2500,
+                  "h": 3051
+                },
+                {
+                  "src": "media/2021-irsss-fundraiser/gillian-02-copy.jpg",
+                  "w": 1500,
+                  "h": 2178
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

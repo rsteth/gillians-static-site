@@ -1,0 +1,109 @@
+{
+  "id": "2022-banff-centre",
+  "type": "page",
+  "path": "/new-page-3",
+  "title": "2022 - Banff Centre",
+  "navLabel": "2022- Banff Centre",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h3>Studio installation at the Banff Centre for Arts and Creativity 2022. </h3><p>Images: Felix Rapp and Rita Taylor, Banff Centre 2022</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 3,
+              "fit": "fit",
+              "lightbox": false,
+              "items": [
+                {
+                  "src": "media/2022-banff-centre/0w0a0247-copy.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-banff-centre/0w0a0250-copy.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-banff-centre/0w0a0252-copy.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-banff-centre/0w0a0253-copy.jpg",
+                  "w": 2500,
+                  "h": 1633
+                },
+                {
+                  "src": "media/2022-banff-centre/soap-and-silk-oil-on-canvas.jpg",
+                  "w": 1705,
+                  "h": 1326
+                },
+                {
+                  "src": "media/2022-banff-centre/the-mirror-and-the-light-2022-hair-beeswax-bronze-nail-copy.jpg",
+                  "w": 2500,
+                  "h": 3850
+                },
+                {
+                  "src": "media/2022-banff-centre/the-mirror-and-the-light-2022-hair-beeswax-bronze-nail-detail-i.jpg",
+                  "w": 2062,
+                  "h": 2839,
+                  "focus": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "src": "media/2022-banff-centre/the-mirror-and-the-light-2022-hair-beeswax-bronze-nail-detail-ii.jpg",
+                  "w": 2396,
+                  "h": 3062
+                },
+                {
+                  "src": "media/2022-banff-centre/the-mirror-and-the-light.jpg",
+                  "w": 2500,
+                  "h": 1860
+                },
+                {
+                  "src": "media/2022-banff-centre/lipslip-2022-bronze.jpg",
+                  "w": 2500,
+                  "h": 1777
+                },
+                {
+                  "src": "media/2022-banff-centre/little-leading-mention-nothing-2022-oil-on-canvas-and-bronze.jpg",
+                  "w": 1366,
+                  "h": 2049
+                },
+                {
+                  "src": "media/2022-banff-centre/dscf0434.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-banff-centre/dirt-not-copper-makes-a-color-darker-2022-oil-on-canvas-61-x-48-inches.jpg",
+                  "w": 2500,
+                  "h": 2431
+                },
+                {
+                  "src": "media/2022-banff-centre/dscf0453.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-banff-centre/untitled-2022-oil-on-canvas.jpg",
+                  "w": 2500,
+                  "h": 3468
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

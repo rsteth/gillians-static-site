@@ -1,0 +1,124 @@
+{
+  "id": "2021-headline-gallery",
+  "type": "page",
+  "path": "/2021-headline-gallery-1",
+  "title": "2021 - Headline Gallery",
+  "navLabel": "2021 - Headline Gallery",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h1>Readability: Internal Landscapes</h1><h3>Headline Gallery</h3><p>Digital exhibition: October 20th - November 19th 2021</p>"
+            },
+            {
+              "type": "text",
+              "html": "<p><em>Painting is a language with many co-existing dualities; a painting functions as an image but also as an object and surface; is historical and modern; and, is grounded in both conceptual and material conversations. Centred in this medium, my practice is invested in examining when these opposing aspects collide. I want to make something that necessarily has to be a painting; engaging in the material particularities of the medium understood as adaptive, self-organizing and irreducible to other frameworks. In my studio practice, this translates to speculative thinking and making, listening to how the medium moves and speaks. </em></p><p><em>Grounded in materiality, my research surrounds the ‘readability’ of images, materials and text,  particularly how these semiotic systems intersect. While text has a long relationship describing and demarcating painting and sculpture — especially in discourse around conceptual art — I am curious as to how the descriptive power of materials and language, side by side, may destabilize or unfurl. </em></p><p><em>While I work with forms of figurative imagery, I invested in finding and creating moments that refuse to immediately disclose their meaning or significance. Similarly I am drawn to textual moments where we lose our linguistic mooring, the allusion of stability in symbolic language. Where language refuses to consistently index meaning, it collapses the way in which the words operate in their singularity. I see this functioning similarly in textual and material languages; meaning is a continuously evolving present, being made and remade with each reading. It shimmers and becomes elusive. The semiotic wobble and vibration emphasizes the fragility of the relationship between the object and the subject; the thing in the world and the ways in which we as subjects enact and bring meaning to them. </em></p><p><em>For some time I have been developing a research methodology and a unique material vernacular to explore these ideas in my practice. I see parallels between systems of visual and textual language, and my most recent research has been focused on the symptomatic and emblematic ways language informs my work. Yet these semiotic systems are distinct and when brought together they become competing vocabularies. There is tension between readability of the image and readability of the text. Similarly there is tension between the painting as an object, its material presence, and painting as an image and allusion to another space. The friction and suspense between these realizations of painting plays an important role in my work. </em></p>"
+            },
+            {
+              "type": "image",
+              "src": "media/2021-headline-gallery/dsc-1522.jpg",
+              "w": 2500,
+              "h": 1664
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "embed",
+              "src": "https://my.matterport.com/show/?m=7e2VAph3sAY",
+              "w": 853,
+              "h": 480
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "button",
+              "label": "learn more",
+              "href": "https://headlinegallery.com/viewing-room/2-readability-through-the-lens/",
+              "size": "medium",
+              "align": "center"
+            },
+            {
+              "type": "spacer",
+              "size": 1
+            },
+            {
+              "type": "image",
+              "src": "media/2021-headline-gallery/dsc-1504.jpg",
+              "w": 2500,
+              "h": 1748
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 7,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-headline-gallery/dsc-1525.jpg",
+              "w": 2439,
+              "h": 3502,
+              "ratio": 131.544
+            }
+          ]
+        },
+        {
+          "span": 5,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-headline-gallery/dsc-1474.jpg",
+              "w": 2500,
+              "h": 3675,
+              "ratio": 153.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 4,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-headline-gallery/dsc-1497.jpg",
+              "w": 2500,
+              "h": 1873
+            },
+            {
+              "type": "image",
+              "src": "media/2021-headline-gallery/dsc-1496.jpg",
+              "w": 2500,
+              "h": 1664
+            }
+          ]
+        },
+        {
+          "span": 8,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-headline-gallery/dsc-1472.jpg",
+              "w": 2500,
+              "h": 1664,
+              "ratio": 72.865
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

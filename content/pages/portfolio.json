@@ -1,0 +1,137 @@
+{
+  "id": "portfolio",
+  "type": "gallery",
+  "path": "/portfolio",
+  "title": "portfolio",
+  "navLabel": "portfolio",
+  "items": [
+    {
+      "id": "k87zefe1k5jje2wswylnubjkzttphr-ha2ba",
+      "src": "media/portfolio/31.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Caravan",
+      "caption": ""
+    },
+    {
+      "id": "7c2727rz2jqlgozbb9lo591dzhrrq2-af9sb",
+      "src": "media/portfolio/28.jpg",
+      "w": 2500,
+      "h": 2500,
+      "title": "Cliffs",
+      "caption": ""
+    },
+    {
+      "id": "x1noqgw1cgdky6s4nbfhvgmfcoea5e-dzfdl",
+      "src": "media/portfolio/30.jpg",
+      "w": 2500,
+      "h": 2000,
+      "title": "Dock",
+      "caption": ""
+    },
+    {
+      "id": "o7rn88hd4l7ye324alrfsp09rik224-f93kg",
+      "src": "media/portfolio/76.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Solitude",
+      "caption": ""
+    },
+    {
+      "id": "obni40humasuq3tvvfkidvm8odtf6a-z8hy8",
+      "src": "media/portfolio/16.jpg",
+      "w": 2500,
+      "h": 2000,
+      "title": "Morning Fog II",
+      "caption": ""
+    },
+    {
+      "id": "70240paw7ni70oywd47oxaxxbwhfmy-5t2nj",
+      "src": "media/portfolio/80.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Dive",
+      "caption": ""
+    },
+    {
+      "id": "9jwezvv5rbgc9ayl5dy8gv3ghwthtu-4tmrn",
+      "src": "media/portfolio/97.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Dry Fire",
+      "caption": ""
+    },
+    {
+      "id": "372iq8aywm20luyvfrkwguhir2easu-7m8y2",
+      "src": "media/portfolio/27.jpg",
+      "w": 2500,
+      "h": 2500,
+      "title": "Morning Fog I",
+      "caption": ""
+    },
+    {
+      "id": "huax1fgllzbpsdulqgpkgbi1s7nn8d-79wg7",
+      "src": "media/portfolio/96.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Autumn",
+      "caption": ""
+    },
+    {
+      "id": "5od2agacgysqd9gjmt99e90bivagx5-fbepj",
+      "src": "media/portfolio/13.jpg",
+      "w": 2500,
+      "h": 2000,
+      "title": "Yacht",
+      "caption": ""
+    },
+    {
+      "id": "78qxm9dzqdwstootfk59ukzcnx47ec-abdjr",
+      "src": "media/portfolio/74.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Minions",
+      "caption": ""
+    },
+    {
+      "id": "0leea8gpqipn7vb27kabpqm2lx4eue-9byan",
+      "src": "media/portfolio/52.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Wood",
+      "caption": ""
+    },
+    {
+      "id": "8f7b1djrp7e9ctc4k4klii3xf4am7k-pk7e9",
+      "src": "media/portfolio/25.jpg",
+      "w": 2500,
+      "h": 2500,
+      "title": "Valley Fog",
+      "caption": ""
+    },
+    {
+      "id": "0hkc5nj9hkps7ak24lcz3wksi7zd5s-4exzb",
+      "src": "media/portfolio/29.jpg",
+      "w": 2500,
+      "h": 2000,
+      "title": "Squad",
+      "caption": ""
+    },
+    {
+      "id": "rxyt8kxj35yvlqz5weayl2dz2kt8lf-namxc",
+      "src": "media/portfolio/36.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Risk",
+      "caption": ""
+    },
+    {
+      "id": "8hpkndp3k8s0oojmrz0az0jts3ymdw-t4kk3",
+      "src": "media/portfolio/34.jpg",
+      "w": 2500,
+      "h": 1667,
+      "title": "Lineup",
+      "caption": ""
+    }
+  ]
+}

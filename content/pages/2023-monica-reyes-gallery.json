@@ -1,0 +1,105 @@
+{
+  "id": "2023-monica-reyes-gallery",
+  "type": "page",
+  "path": "/2023-monica-reyes-gallery",
+  "title": "2023 Monica Reyes Gallery",
+  "navLabel": "2023 Monica Reyes Gallery",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h1><strong><em>The change that weakens the hour</em></strong></h1><h3><strong><em><br></em></strong>Monica Reyes Gallery, March 2023</h3><p>Exhibition text by Chelsea Yuill<strong><br><br>The internet is synonymous with the artist sketchbook, an unending data pool of our lives uploaded, a repository for our collective unconscious. Crowdsourced pixels become the source material for the bones of another image: a painting, a sculpture, a film, a photograph, a textile. The translation of the digital image from one medium to the next is proving to know few bounds. How much art produced today exists uninfluenced by the internet? Vancouver-based artist Gillian Haigh wants to make a painting that is and can only be the thing itself: a painting. Each artwork begins from an unexpected and ironic starting point: the internet. Mining this archive of collective imagination, Haigh zooms in on unremarkable, nondescript images. She gets so close to and digitally alters the subject or object that they become illegible and are pared down to their essence: a surface, a shape, a pattern. Although Haigh sees these images as unimportant, her process speaks to the magnitude of disposable, inconsequential images that permeate our personal and public lives. <br><br>    As a means to an end, Haigh translates the cursory image into an evocative and optical painting within, at times, thirteen-hour sittings. Each painting blurs to rupture perception, time, and language, becoming a world containing its own index of inherited, borrowed, and reconfigured logic and syntax. Nothing made can be without reference. For Haigh, she teeters between admiration and contention, learning and unlearning of modernist and conceptualist rhetorics. Between this push and pull, she invokes queer thought by using a “textual and visual vocabulary where we lose our linguistic mooring.” A string of words; linework that blurs the likeness of figuration and abstraction. It is not one or the other it is both and other things too. <br><br>    A throughline of  the change that weakens the hour, is the push and pull tension emphasized by using monochromatic and blurring visual strategies. The fast readability and directness of the monochrome is deceptive. The gradient has a presence of depth and aura, subtly shifting, never settled. Blurring compliments the gradient, softening its direct unsettling mood. The feeling that the painting may never dry, may never be finished. Contained within the labour-intensive periods of making the painting, the responsiveness of the material, the liquidity of the paint is an evolving call and response informed by maker and material. Laurie Anderson aptly sang, “language is a virus,” and it is in everything we do. Language: visual, physical, verbal, or text, is –for humans– a foundational point in how we create, affirm, rupture, and re-establish meaning. Language is how we build worlds. Images do not just speak; they talk back.</strong></p>"
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/01-dsc-1623.jpg",
+              "w": 2500,
+              "h": 1664,
+              "ratio": 75
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/05-zdscf2593.jpg",
+              "w": 2500,
+              "h": 1898
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/dscf2304.jpg",
+              "w": 2500,
+              "h": 1664
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/07-soap-and-silk-oil-on-canvas-20-25-x-24.jpg",
+              "w": 1705,
+              "h": 1326
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/dscf2636.jpg",
+              "w": 2500,
+              "h": 2403
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/03-dscf2622-copy.jpg",
+              "w": 2500,
+              "h": 1786,
+              "ratio": 75
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/mr-no-reason-to-say-that-there-was-a-time-2022-oil-on-canvas-72-x-72-i.jpg",
+              "w": 2500,
+              "h": 2277
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/07-soap-and-silk-oil-on-canvas-20-25-x-24.jpg",
+              "w": 1705,
+              "h": 1326
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 7,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/04-dscf2613.jpg",
+              "w": 2500,
+              "h": 3757
+            }
+          ]
+        },
+        {
+          "span": 5,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/04-no-bell-to-ring-2022-oil-on-canvas-23-25-x-17-inches.jpg",
+              "w": 2500,
+              "h": 3389,
+              "ratio": 134.877
+            },
+            {
+              "type": "image",
+              "src": "media/2023-monica-reyes-gallery/no-bell-to-ring-2022-oil-on-canvas-23-25-x-17-inches.jpg",
+              "w": 2411,
+              "h": 2411
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

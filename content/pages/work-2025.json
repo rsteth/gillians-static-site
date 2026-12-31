@@ -1,0 +1,135 @@
+{
+  "id": "work-2025",
+  "type": "page",
+  "path": "/2025",
+  "title": "2025",
+  "navLabel": "2025",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/work-2025/2025-06-05-17-11-01-copy.jpg",
+              "w": 2500,
+              "h": 2150,
+              "ratio": 46.964
+            },
+            {
+              "type": "gallery",
+              "columns": 4,
+              "fit": "fill",
+              "lightbox": false,
+              "items": [
+                {
+                  "src": "media/work-2025/432a9622.jpg",
+                  "w": 2500,
+                  "h": 1774
+                },
+                {
+                  "src": "media/work-2025/install-centre-bay2.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/work-2025/install-centre-bay4.jpg",
+                  "w": 2500,
+                  "h": 1737
+                },
+                {
+                  "src": "media/work-2025/wip-install-centre-bay5.jpg",
+                  "w": 2500,
+                  "h": 1629
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "src": "media/work-2025/dscf2929.jpg",
+              "w": 2500,
+              "h": 3137,
+              "ratio": 95.455
+            },
+            {
+              "type": "image",
+              "src": "media/work-2025/dscf31691.jpg",
+              "w": 2500,
+              "h": 1376,
+              "ratio": 60.207
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2026-thesis-exhibition/010a7265.jpg",
+              "w": 2500,
+              "h": 3750,
+              "ratio": 90.81
+            },
+            {
+              "type": "image",
+              "src": "media/2026-thesis-exhibition/2025-06-05-17-07-17.jpg",
+              "w": 2500,
+              "h": 2530
+            }
+          ]
+        },
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/work-2025/2025-06-05-17-09-222.jpg",
+              "w": 2500,
+              "h": 3391,
+              "ratio": 135.142
+            },
+            {
+              "type": "image",
+              "src": "media/work-2025/2025-06-06-15-48-17.jpg",
+              "w": 2500,
+              "h": 1666
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2026-thesis-exhibition/2025-06-05-17-13-36.jpg",
+              "w": 2500,
+              "h": 3559,
+              "ratio": 149.144
+            }
+          ]
+        },
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2026-thesis-exhibition/2025-06-05-16-58-31b.jpg",
+              "w": 2500,
+              "h": 3564,
+              "ratio": 148.961
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "GILLIAN N. HAIGH",
+  "url": "https://gilliannhaigh.com",
+  "home": "2026-thesis-exhibition",
+  "nav": [
+    {
+      "label": "WORK",
+      "pages": [
+        "work-2025",
+        "work-2023-24",
+        "work-2022",
+        "work-2021",
+        "work-2020"
+      ],
+      "path": "/painting"
+    },
+    {
+      "label": "SELECTED EXHIBITIONS",
+      "pages": [
+        "2026-thesis-exhibition",
+        "2023-monica-reyes-gallery",
+        "2022-banff-centre",
+        "2022-in-out",
+        "2021-headline-gallery",
+        "2021-port-moody"
+      ],
+      "path": "/exhibitions"
+    },
+    {
+      "label": "PROJECTS",
+      "pages": [
+        "2021-irsss-fundraiser",
+        "temporary-collective",
+        "writing"
+      ],
+      "path": "/other-projects"
+    }
+  ],
+  "navSecondary": [
+    {
+      "page": "contact"
+    }
+  ]
+}

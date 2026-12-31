@@ -1,0 +1,115 @@
+{
+  "id": "temporary-collective",
+  "type": "page",
+  "path": "/temporary-collective-2019-1",
+  "title": "TEMPORARY COLLECTIVE",
+  "navLabel": "TEMPORARY COLLECTIVE",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<p>Temporary Collective evolved out of a performance course taught by Randy Lee Cutler in the spring of 2018 at Emily Carr University. Members of the collective include Tianna Barton, Fadwa Bouziane, Keely Bruce, Randy Lee Cutler, Matthew <br>Dillon, Maya Gauvin, Mimi Gonzalez Guerra, Gillian Haigh, Caroline Lee and Brigitte Patenaude. </p><p>Responses to the Collection is an ongoing series that invites a broad range of guest contributors to select work from the Outdoor Art Collection as subjects for reflection and response. Exploring how the UBC campus can be a fruitful place for experimentation and learning, Temporary Collective have come together to perform through movement and rhythmic gestures, responses to Asiatic Head by Otto Fischer-Credo (1958/1977) and The Shadow by Esther Shalev-Gerz (2018). The collective of ten artists attempts to dialogue with these two very different artworks by generating an embodied engagement with site, materiality and history.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/temporary-collective/kzimg-9907.jpg",
+              "w": 2500,
+              "h": 1875
+            }
+          ]
+        },
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/temporary-collective/kzimg-9899.jpg",
+              "w": 2500,
+              "h": 1875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 4,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/temporary-collective/kzimg-9897.jpg",
+              "w": 2500,
+              "h": 1875
+            }
+          ]
+        },
+        {
+          "span": 4,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/temporary-collective/190208-shadow-temporarycollective-0103.jpg",
+              "w": 1800,
+              "h": 1200,
+              "ratio": 75
+            }
+          ]
+        },
+        {
+          "span": 4,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/temporary-collective/190208-shadow-temporarycollective-0048.jpg",
+              "w": 1800,
+              "h": 1200,
+              "ratio": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/temporary-collective/190208-shadow-temporarycollective-0034.jpg",
+              "w": 1800,
+              "h": 1200,
+              "ratio": 75
+            }
+          ]
+        },
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/temporary-collective/mbimg-2414.jpg",
+              "w": 1800,
+              "h": 1200,
+              "ratio": 75
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

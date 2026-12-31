@@ -1,0 +1,120 @@
+{
+  "id": "2021-port-moody",
+  "type": "page",
+  "path": "/enough-choice-makes-a-steady-midnight",
+  "title": "ENOUGH CHOICE MAKES A STEADY MIDNIGHT; Port Moody Arts Centre",
+  "navLabel": "2021 - Port Moody Arts Centre",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h1>Enough Choice Makes a Steady Midnight</h1><p>Port Moody Arts Centre, May 20th - June 20th 2021</p>"
+            },
+            {
+              "type": "button",
+              "label": "DIGITAL GALLERY",
+              "href": "https://pomoarts.ca/exhibitions/enough-choice-makes-a-steady-midnight",
+              "size": "medium",
+              "align": "left"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-port-moody/dscf2244.jpg",
+              "w": 2500,
+              "h": 1886,
+              "ratio": 75
+            }
+          ]
+        },
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-port-moody/dscf2276.jpg",
+              "w": 2500,
+              "h": 3750,
+              "ratio": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 8,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-port-moody/dscf2291.jpg",
+              "w": 2500,
+              "h": 1667,
+              "ratio": 75
+            }
+          ]
+        },
+        {
+          "span": 4,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-port-moody/dscf2287.jpg",
+              "w": 2500,
+              "h": 1949,
+              "ratio": 75
+            },
+            {
+              "type": "image",
+              "src": "media/2021-port-moody/dscf2286.jpg",
+              "w": 2500,
+              "h": 1774,
+              "ratio": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-port-moody/dscf2293.jpg",
+              "w": 2500,
+              "h": 1727,
+              "ratio": 75
+            }
+          ]
+        },
+        {
+          "span": 6,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/2021-port-moody/dscf2294.jpg",
+              "w": 2500,
+              "h": 1729,
+              "ratio": 75
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

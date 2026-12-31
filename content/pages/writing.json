@@ -1,0 +1,28 @@
+{
+  "id": "writing",
+  "type": "page",
+  "path": "/new-page-1",
+  "title": "WRITING",
+  "navLabel": "WRITING",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/writing/screenshot-2018-12-22-14-29-09.jpg",
+              "w": 1838,
+              "h": 1272
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\"><a href=\"https://peripheralreview.com/2018/12/13/speculative-methodologies-veils-of-a-bog-at-the-western-front/\" target=\"_blank\">Speculative Methodologies: Veils of a Bog at the Western Front</a></h1><p><em>“Just beyond the small reception area of the Western Front, a black doorway called to me. Inside, a chorus of echoing crickets and croaks harmonized with an unworldly drone. The noise beckoned me into the tenebrous space, pulling me through the doorway into a cloth hallway cloaked in total darkness…..”</em></p><p><em>Read full article at </em><a href=\"https://peripheralreview.com/2018/12/13/speculative-methodologies-veils-of-a-bog-at-the-western-front/\" target=\"_blank\"><em>Peripheral Review</em></a></p><p></p><p></p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

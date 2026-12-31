@@ -1,0 +1,80 @@
+{
+  "id": "2022-in-out",
+  "type": "page",
+  "path": "/2022-inout",
+  "title": "2022 - IN/OUT",
+  "navLabel": "2022 - IN/OUT",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h3>IN/OUT - Group Exhibition at the Banff Centre for Arts and Creativity</h3><p>Artists; </p><p>Ayam Yaldo, Felix Rapp, Gillian Haigh, Greg Staats, Holly Chang, Joy Wong, Lauren Chipeur, Myung-Sun Kim, Reyhan, Yazdani , Sharon Norwood, Walter Scott</p><p>Curated by Felix Rapp, all images credits Felix Rapp 2022</p>"
+            },
+            {
+              "type": "gallery",
+              "columns": 3,
+              "fit": "fit",
+              "lightbox": false,
+              "items": [
+                {
+                  "src": "media/2022-in-out/0w0a0076.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0080.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0084.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/image-text-2022-36-x-36-inches-oil-on-canvas.jpg",
+                  "w": 2500,
+                  "h": 2511
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0088.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0099.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0102.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0105.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0107.jpg",
+                  "w": 2500,
+                  "h": 1667
+                },
+                {
+                  "src": "media/2022-in-out/0w0a0109.jpg",
+                  "w": 2500,
+                  "h": 1667
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

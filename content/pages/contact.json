@@ -1,0 +1,55 @@
+{
+  "id": "contact",
+  "type": "page",
+  "path": "/contact",
+  "title": "ABOUT / CONTACT",
+  "navLabel": "ABOUT / CONTACT",
+  "rows": [
+    {
+      "cols": [
+        {
+          "span": 12,
+          "blocks": [
+            {
+              "type": "image",
+              "src": "media/contact/1-studio-shot-studies-oct-2020-copy.jpg",
+              "w": 2500,
+              "h": 2509
+            },
+            {
+              "type": "text",
+              "html": "<h1>Contact</h1>"
+            },
+            {
+              "type": "form",
+              "submit": "Submit",
+              "thanks": "Thank you!",
+              "fields": [
+                {
+                  "type": "name",
+                  "label": "Name",
+                  "required": true
+                },
+                {
+                  "type": "email",
+                  "label": "Email",
+                  "required": true
+                },
+                {
+                  "type": "text",
+                  "label": "Subject",
+                  "required": true
+                },
+                {
+                  "type": "textarea",
+                  "label": "Message",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
