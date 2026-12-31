@@ -9,7 +9,7 @@ compatibility_date = "2026-06-01"
 GOOGLE_CLIENT_ID = ""
 GITHUB_REPO = "rsteth/gillians-static-site"
 GITHUB_BRANCH = "main"
-ALLOWED_ORIGINS = "https://rsteth.github.io https://gilliannhaigh.com https://www.gilliannhaigh.com"
+ALLOWED_ORIGINS = "https://stethem.com https://gilliannhaigh.com https://www.gilliannhaigh.com"
 
 # At most 5 contact-form messages a minute from one address.
 [[ratelimits]]

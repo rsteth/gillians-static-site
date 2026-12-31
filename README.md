@@ -36,7 +36,7 @@ The site is at http://localhost:4000 and the editor at http://localhost:4000/adm
 2. In the repository, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. Run **Actions → Publish site**, or push anything. The first run takes a few minutes because it resizes every image.
 
-It will be at https://rsteth.github.io/gillians-static-site/ until the domain moves.
+It will be at https://stethem.com/gillians-static-site/ until the domain moves. (GitHub uses the account's own domain instead of `rsteth.github.io`.) Google sign-in only works over `https`, so if that address opens as `http`, tick **Enforce HTTPS** in the Pages settings of the repository that owns `stethem.com`.
 
 ## Connect the editor
 
@@ -47,7 +47,7 @@ You need about 20 minutes, a Google account, and a free Cloudflare account.
 1. In [Google Cloud Console](https://console.cloud.google.com/), create a project.
 2. Open **Google Auth Platform**. Give the app a name, choose **External**, then under **Audience** press **Publish app**. Only basic sign-in is used, so Google doesn't need to review it.
 3. Under **Clients**, create a **Web application** client. Add these **Authorized JavaScript origins**, and no redirect URIs:
-   - `https://rsteth.github.io`
+   - `https://stethem.com`
    - `https://gilliannhaigh.com`
    - `https://www.gilliannhaigh.com`
 4. Copy the client ID, which ends in `.apps.googleusercontent.com`. It isn't secret. Put it in both `site.config.json` (`googleClientId`) and `worker/wrangler.toml` (`GOOGLE_CLIENT_ID`).
